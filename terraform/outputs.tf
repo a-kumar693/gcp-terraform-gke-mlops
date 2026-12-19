@@ -1,7 +1,2 @@
-output "vpc_name" {
-  value = google_compute_network.vpc.name
-}
-
-output "gke_cluster_name" {
-  value = google_container_cluster.primary.name
-}
+output "vpc_name" { value = module.vpc.network_name }
+output "gke_cluster_name" { value = module.gke.cluster_name }
